@@ -1,9 +1,9 @@
 {
-  "geode": "4.6.3",
-  "gd": { "android": "2.2074" },
-  "id": "yourname.instant-complete",
+  "geode": "5.0.0",
+  "gd": { "android": "2.2081" },
+  "id": "mrcreeper.instant-complete",
   "name": "Instant Complete",
   "version": "v1.0.0",
-  "developer": "yourname",
+  "developer": "mrcreeper",
   "description": "Кнопка мгновенного прохождения уровня"
 }
