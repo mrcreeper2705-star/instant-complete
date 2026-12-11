@@ -1,0 +1,9 @@
+{
+  "geode": "4.6.3",
+  "gd": { "android": "2.2074" },
+  "id": "yourname.instant-complete",
+  "name": "Instant Complete",
+  "version": "v1.0.0",
+  "developer": "yourname",
+  "description": "Кнопка мгновенного прохождения уровня"
+}
