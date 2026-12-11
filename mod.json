@@ -1,6 +1,6 @@
 {
-  "geode": "5.0.0",
-  "gd": { "android": "2.2081" },
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
   "id": "mrcreeper.instant-complete",
   "name": "Instant Complete",
   "version": "v1.0.0",
